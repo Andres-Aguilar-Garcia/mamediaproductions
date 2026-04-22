@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MA Media Productions — Vertical Drama</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- NAV -->
+<div style="display:flex;justify-content:space-between;align-items:center;padding:28px 48px;border-bottom:0.5px solid rgba(240,237,230,0.08);position:sticky;top:0;z-index:100;background:#0c0c0a;">
+  <span style="display:flex;align-items:baseline;gap:10px;"><span style="font-size:13px;letter-spacing:0.18em;text-transform:uppercase;font-weight:400;color:#f0ede6;">MA Media</span><span style="font-size:9px;letter-spacing:0.22em;text-transform:uppercase;color:#666;">Productions</span></span>
+  <div style="display:flex;gap:48px;align-items:center;">
+    <a href="#about" style="font-size:11px;letter-spacing:0.14em;color:#666;text-transform:uppercase;text-decoration:none;transition:color 0.2s;" onmouseover="this.style.color='#f0ede6'" onmouseout="this.style.color='#666'">About</a>
+    <a href="#portfolio" style="font-size:11px;letter-spacing:0.14em;color:#666;text-transform:uppercase;text-decoration:none;" onmouseover="this.style.color='#f0ede6'" onmouseout="this.style.color='#666'">Portfolio</a>
+    <a href="#directors" style="font-size:11px;letter-spacing:0.14em;color:#666;text-transform:uppercase;text-decoration:none;" onmouseover="this.style.color='#f0ede6'" onmouseout="this.style.color='#666'">Directors</a>
+    <a href="#process" style="font-size:11px;letter-spacing:0.14em;color:#666;text-transform:uppercase;text-decoration:none;" onmouseover="this.style.color='#f0ede6'" onmouseout="this.style.color='#666'">Process</a>
+  </div>
+  <a href="#contact" style="font-size:11px;letter-spacing:0.14em;text-transform:uppercase;text-decoration:none;color:#f0ede6;border:0.5px solid rgba(240,237,230,0.4);padding:10px 24px;" onmouseover="this.style.borderColor='#f0ede6'" onmouseout="this.style.borderColor='rgba(240,237,230,0.4)'">Let's collaborate</a>
+</div>
+
+<!-- SLIDER SECTION -->
+<div style="background:#0c0c0a;">
+
+  <!-- REEL SECTION -->
+  <div class="reel-section" onclick="openReel()">
+    <div class="reel-bg"></div>
+    <div class="reel-bar-top"></div>
+    <div class="reel-bar-bottom"></div>
+    <div class="reel-center">
+      <div class="reel-dot"></div>
+      <div class="reel-label">Press Play</div>
+    </div>
+  </div>
+
+  <!-- REEL OVERLAY -->
+  <div id="reel-overlay" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.95);z-index:999;align-items:center;justify-content:center;">
+    <div style="position:relative;width:90%;max-width:1100px;">
+      <button onclick="closeReel()" style="position:absolute;top:-48px;right:0;background:none;border:none;color:#666;font-size:11px;letter-spacing:0.18em;text-transform:uppercase;cursor:pointer;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;" onmouseover="this.style.color='#f0ede6'" onmouseout="this.style.color='#666'">Close ✕</button>
+      <div style="position:relative;width:100%;height:0;padding-bottom:56.25%;">
+        <iframe id="reel-iframe" src="" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- STRIPS WRAPPER -->
+  <div style="overflow:hidden;height:380px;position:relative;">
+    <div style="position:absolute;top:-20px;left:-60px;right:-60px;transform:rotate(-6deg);transform-origin:left center;">
+
+      <!-- GRADIENT TOP -->
+      <div style="height:80px;background:linear-gradient(135deg, #1a0a0a 0%, #0c0c0a 40%, #0a1a12 100%);"></div>
+
+<!-- STRIP -->
+<div style="overflow:hidden;height:283px;margin-bottom:4px;">
+  <div style="width:300%;">
+    <div style="display:flex;gap:6px;animation:diag 25s linear infinite;width:max-content;">
+      <!-- SET 1 -->
+      <div class="p"><img src="https://res.cloudinary.com/dlf3rffsh/image/upload/v1776857097/Your_Husband_Is_Mine_TV_Mini_Series_2025_c2vymz.jpg" style="width:100%;height:100%;object-fit:cover;display:block;"><div class="pl">Your Husband Is Mine</div></div>
+      <div class="p"><img src="https://res.cloudinary.com/dlf3rffsh/image/upload/v1776857096/The_Hidden_Billionaire_in_First_Class_TV_Mini_Series_2025_pd1rsz.jpg" style="width:100%;height:100%;object-fit:cover;display:block;"><div class="pl">The Hidden Billionaire</div></div>
+      <div class="p"><img src="https://res.cloudinary.com/dlf3rffsh/image/upload/v1776550409/Money_Robots_and_a_Happy_4th_of_July_TV_Mini_Series_2025_ojcnhx.jpg" style="width:100%;height:100%;object-fit:cover;display:block;"><div class="pl">Money Robots</div></div>
+      <div class="p"><img src="https://res.cloudinary.com/dlf3rffsh/image/upload/v1776857095/My_Vampire_System_2_TV_Mini_Series_2024_v1l3p0.jpg" style="width:100%;height:100%;object-fit:cover;display:block;"><div class="pl">My Vampire System 2</div></div>
+      <div class="p"><img src="https://res.cloudinary.com/dlf3rffsh/image/upload/v1776857095/Chosen_by_Fate_Rejected_by_the_Alpha_TV_Mini_Series_2024_mjk9nm.jpg" style="width:100%;height:100%;object-fit:cover;display:block;"><div class="pl">Chosen by Fate</div></div>
+      <div class="p"><img src="https://res.cloudinary.com/dlf3rffsh/image/upload/v1776857094/Chosen_by_Fate_Rejected_by_the_Alpha_TV_Mini_Series_2024_Diversity_whjauq.jpg" style="width:100%;height:100%;object-fit:cover;display:block;"><div class="pl">Chosen by Fate — Diversity</div></div>
+      <div class="p"><img src="https://res.cloudinary.com/dlf3rffsh/image/upload/v1776857096/Rekindled_Heartache_TV_Mini_Series_2024_ch8o1a.jpg" style="width:100%;height:100%;object-fit:cover;display:block;"><div class="pl">Rekindled Heartache</div></div>
+      <!-- SET 2 -->
+      <div class="p"><img src="https://res.cloudinary.com/dlf3rffsh/image/upload/v1776857097/Your_Husband_Is_Mine_TV_Mini_Series_2025_c2vymz.jpg" style="width:100%;height:100%;object-fit:cover;display:block;"><div class="pl">Your Husband Is Mine</div></div>
+      <div class="p"><img src="https://res.cloudinary.com/dlf3rffsh/image/upload/v1776857096/The_Hidden_Billionaire_in_First_Class_TV_Mini_Series_2025_pd1rsz.jpg" style="width:100%;height:100%;object-fit:cover;display:block;"><div class="pl">The Hidden Billionaire</div></div>
+      <div class="p"><img src="https://res.cloudinary.com/dlf3rffsh/image/upload/v1776550409/Money_Robots_and_a_Happy_4th_of_July_TV_Mini_Series_2025_ojcnhx.jpg" style="width:100%;height:100%;object-fit:cover;display:block;"><div class="pl">Money Robots</div></div>
+      <div class="p"><img src="https://res.cloudinary.com/dlf3rffsh/image/upload/v1776857095/My_Vampire_System_2_TV_Mini_Series_2024_v1l3p0.jpg" style="width:100%;height:100%;object-fit:cover;display:block;"><div class="pl">My Vampire System 2</div></div>
+      <div class="p"><img src="https://res.cloudinary.com/dlf3rffsh/image/upload/v1776857095/Chosen_by_Fate_Rejected_by_the_Alpha_TV_Mini_Series_2024_mjk9nm.jpg" style="width:100%;height:100%;object-fit:cover;display:block;"><div class="pl">Chosen by Fate</div></div>
+      <div class="p"><img src="https://res.cloudinary.com/dlf3rffsh/image/upload/v1776857094/Chosen_by_Fate_Rejected_by_the_Alpha_TV_Mini_Series_2024_Diversity_whjauq.jpg" style="width:100%;height:100%;object-fit:cover;display:block;"><div class="pl">Chosen by Fate — Diversity</div></div>
+      <div class="p"><img src="https://res.cloudinary.com/dlf3rffsh/image/upload/v1776857096/Rekindled_Heartache_TV_Mini_Series_2024_ch8o1a.jpg" style="width:100%;height:100%;object-fit:cover;display:block;"><div class="pl">Rekindled Heartache</div></div>
+      <!-- SET 3 -->
+      <div class="p"><img src="https://res.cloudinary.com/dlf3rffsh/image/upload/v1776857097/Your_Husband_Is_Mine_TV_Mini_Series_2025_c2vymz.jpg" style="width:100%;height:100%;object-fit:cover;display:block;"><div class="pl">Your Husband Is Mine</div></div>
+      <div class="p"><img src="https://res.cloudinary.com/dlf3rffsh/image/upload/v1776857096/The_Hidden_Billionaire_in_First_Class_TV_Mini_Series_2025_pd1rsz.jpg" style="width:100%;height:100%;object-fit:cover;display:block;"><div class="pl">The Hidden Billionaire</div></div>
+      <div class="p"><img src="https://res.cloudinary.com/dlf3rffsh/image/upload/v1776550409/Money_Robots_and_a_Happy_4th_of_July_TV_Mini_Series_2025_ojcnhx.jpg" style="width:100%;height:100%;object-fit:cover;display:block;"><div class="pl">Money Robots</div></div>
+      <div class="p"><img src="https://res.cloudinary.com/dlf3rffsh/image/upload/v1776857095/My_Vampire_System_2_TV_Mini_Series_2024_v1l3p0.jpg" style="width:100%;height:100%;object-fit:cover;display:block;"><div class="pl">My Vampire System 2</div></div>
+      <div class="p"><img src="https://res.cloudinary.com/dlf3rffsh/image/upload/v1776857095/Chosen_by_Fate_Rejected_by_the_Alpha_TV_Mini_Series_2024_mjk9nm.jpg" style="width:100%;height:100%;object-fit:cover;display:block;"><div class="pl">Chosen by Fate</div></div>
+      <div class="p"><img src="https://res.cloudinary.com/dlf3rffsh/image/upload/v1776857094/Chosen_by_Fate_Rejected_by_the_Alpha_TV_Mini_Series_2024_Diversity_whjauq.jpg" style="width:100%;height:100%;object-fit:cover;display:block;"><div class="pl">Chosen by Fate — Diversity</div></div>
+      <div class="p"><img src="https://res.cloudinary.com/dlf3rffsh/image/upload/v1776857096/Rekindled_Heartache_TV_Mini_Series_2024_ch8o1a.jpg" style="width:100%;height:100%;object-fit:cover;display:block;"><div class="pl">Rekindled Heartache</div></div>
+    </div>
+  </div>
+</div>
+
+      <!-- GRADIENT BOTTOM -->
+      <div style="height:80px;background:linear-gradient(135deg, #0a0a1a 0%, #0c0c0a 40%, #1a0a10 100%);"></div>
+
+    </div>
+  </div>
+
+</div>
+
+<!-- MAURICIO BIO -->
+<div id="about" style="padding:80px 40px;background:#0c0c0a;border-bottom:0.5px solid rgba(240,237,230,0.08);">
+<div style="display:grid;grid-template-columns:repeat(2,1fr);gap:0 40px;border-left:0.5px solid rgba(240,237,230,0.1);">    <div>
+      <div style="width:120px;height:120px;border-radius:50%;overflow:hidden;margin-bottom:24px;">
+        <img src="https://res.cloudinary.com/dlf3rffsh/image/upload/v1776854278/DSS07058_wd8bga.webp" style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block;filter:grayscale(15%);">
+      </div>
+      <div style="font-size:10px;letter-spacing:0.22em;color:#555;text-transform:uppercase;margin-bottom:20px;">Producer & Founder</div>
+      <div style="font-size:48px;font-weight:300;line-height:0.95;letter-spacing:-0.02em;margin-bottom:20px;color:#f0ede6;">Mauricio<br>Arrioja</div>
+      <div style="font-size:11px;letter-spacing:0.12em;color:#555;text-transform:uppercase;margin-bottom:32px;">MA Media Productions &nbsp;·&nbsp; Los Angeles</div>
+      <div style="display:flex;gap:20px;flex-wrap:wrap;">
+        <a href="https://www.imdb.com/name/nm3976018/" target="_blank" style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:#666;text-decoration:none;border-bottom:0.5px solid rgba(240,237,230,0.2);padding-bottom:2px;">IMDB</a>
+        <a href="https://www.mamediaproductions.com/" target="_blank" style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:#666;text-decoration:none;border-bottom:0.5px solid rgba(240,237,230,0.2);padding-bottom:2px;">Website</a>
+        <a href="https://www.linkedin.com/in/mauricio-arrioja-b50a9335/" target="_blank" style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:#666;text-decoration:none;border-bottom:0.5px solid rgba(240,237,230,0.2);padding-bottom:2px;">LinkedIn</a>
+        <a href="https://vimeo.com/1070487830" target="_blank" style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:#666;text-decoration:none;border-bottom:0.5px solid rgba(240,237,230,0.2);padding-bottom:2px;">Reel</a>
+        <span style="font-size:10px;letter-spacing:0.1em;color:#444;">213.926.1859</span>
+      </div>
+    </div>
+    <div>
+      <p style="font-size:15px;color:#888;line-height:1.75;margin:0 0 32px;">Originally from Mexico City, Mauricio has been in LA since film school in 2004. He started from the bottom and worked his way up specializing in commercial and narrative film shoots, press junket events, award shows, film festivals, and vertical drama series — producing content distributed across ReelShort, Pocket FM, and more.</p>
+      <div style="display:flex;flex-direction:column;">
+        <a href="https://www.youtube.com/playlist?list=PLZola-ZiDRutp6jQnjbRyMxpF3I2a4i4U" target="_blank" style="text-decoration:none;display:flex;justify-content:space-between;align-items:center;padding:14px 0;border-bottom:0.5px solid rgba(240,237,230,0.08);">
+          <div><div style="font-size:12px;font-weight:500;color:#ccc;margin-bottom:3px;">Your Husband Is Mine</div><div style="font-size:10px;color:#555;letter-spacing:0.08em;">ReelShort · 2025</div></div>
+          <svg width="10" height="10" viewBox="0 0 8 8" fill="none"><path d="M1 7L7 1M7 1H2M7 1V6" stroke="#555" stroke-width="1"/></svg>
+        </a>
+        <a href="https://www.reelshort.com/full-episodes/the-hidden-billionaire-in-first-class-689b432d58c2b18f9509250d" target="_blank" style="text-decoration:none;display:flex;justify-content:space-between;align-items:center;padding:14px 0;border-bottom:0.5px solid rgba(240,237,230,0.08);">
+          <div><div style="font-size:12px;font-weight:500;color:#ccc;margin-bottom:3px;">The Hidden Billionaire in First Class</div><div style="font-size:10px;color:#555;letter-spacing:0.08em;">ReelShort · 2025</div></div>
+          <svg width="10" height="10" viewBox="0 0 8 8" fill="none"><path d="M1 7L7 1M7 1H2M7 1V6" stroke="#555" stroke-width="1"/></svg>
+        </a>
+        <a href="https://www.youtube.com/watch?v=4_2IKJqnyMI" target="_blank" style="text-decoration:none;display:flex;justify-content:space-between;align-items:center;padding:14px 0;border-bottom:0.5px solid rgba(240,237,230,0.08);">
+          <div><div style="font-size:12px;font-weight:500;color:#ccc;margin-bottom:3px;">Chosen by Fate, Rejected by the Alpha</div><div style="font-size:10px;color:#555;letter-spacing:0.08em;">Pocket FM · 2024</div></div>
+          <svg width="10" height="10" viewBox="0 0 8 8" fill="none"><path d="M1 7L7 1M7 1H2M7 1V6" stroke="#555" stroke-width="1"/></svg>
+        </a>
+        <a href="https://www.facebook.com/watch/?v=617973007554813" target="_blank" style="text-decoration:none;display:flex;justify-content:space-between;align-items:center;padding:14px 0;">
+          <div><div style="font-size:12px;font-weight:500;color:#ccc;margin-bottom:3px;">My Vampire System</div><div style="font-size:10px;color:#555;letter-spacing:0.08em;">Pocket FM · 2024</div></div>
+          <svg width="10" height="10" viewBox="0 0 8 8" fill="none"><path d="M1 7L7 1M7 1H2M7 1V6" stroke="#555" stroke-width="1"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PORTFOLIO -->
+<div id="portfolio" style="padding:80px 40px;border-bottom:0.5px solid rgba(240,237,230,0.1);">
+  <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:48px;">
+    <div style="font-size:10px;letter-spacing:0.22em;color:#555;text-transform:uppercase;">Portfolio</div>
+    <div style="font-size:10px;letter-spacing:0.14em;color:#333;text-transform:uppercase;">15 titles</div>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:24px 20px;">
+
+    <div><div style="aspect-ratio:9/16;background:#1a0808;border:0.5px solid rgba(240,237,230,0.06);display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#333;letter-spacing:0.1em;text-transform:uppercase;">Poster coming</span></div><div style="margin-top:10px;"><div style="font-size:10px;color:#444;letter-spacing:0.08em;margin-bottom:4px;">2026</div><div style="font-size:11px;font-weight:500;line-height:1.35;color:#ccc;margin-bottom:6px;">My Alpha Boss Gave Me Triplets</div><div style="font-size:9px;letter-spacing:0.1em;text-transform:uppercase;color:#c0392b;">In Post-Production</div></div></div>
+
+    <div><div style="aspect-ratio:9/16;background:#080f1f;border:0.5px solid rgba(240,237,230,0.06);display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#333;letter-spacing:0.1em;text-transform:uppercase;">Poster coming</span></div><div style="margin-top:10px;"><div style="font-size:10px;color:#444;letter-spacing:0.08em;margin-bottom:4px;">2026</div><div style="font-size:11px;font-weight:500;line-height:1.35;color:#ccc;margin-bottom:6px;">Cyberking Reclaims the Throne</div><div style="font-size:9px;letter-spacing:0.1em;text-transform:uppercase;color:#c0392b;">In Post-Production</div></div></div>
+
+    <div><a href="https://www.reelshort.com/episodes/trailer-your-husband-is-mine-693b8e4d64a3329d740a60c9-eys59laaoo?play_time=1" target="_blank" style="text-decoration:none;display:block;"><div style="aspect-ratio:9/16;border:0.5px solid rgba(240,237,230,0.06);position:relative;overflow:hidden;"><img src="https://res.cloudinary.com/dlf3rffsh/image/upload/v1776857097/Your_Husband_Is_Mine_TV_Mini_Series_2025_c2vymz.jpg" style="width:100%;height:100%;object-fit:cover;display:block;"><div style="position:absolute;bottom:10px;right:10px;width:20px;height:20px;border:0.5px solid rgba(240,237,230,0.3);display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.5);"><svg width="8" height="8" viewBox="0 0 8 8" fill="none"><path d="M1 7L7 1M7 1H2M7 1V6" stroke="#f0ede6" stroke-width="1"/></svg></div></div><div style="margin-top:10px;"><div style="font-size:10px;color:#444;letter-spacing:0.08em;margin-bottom:4px;">2025</div><div style="font-size:11px;font-weight:500;line-height:1.35;color:#ccc;">Your Husband Is Mine</div></div></a></div>
+
+    <div><a href="https://www.youtube.com/watch?v=8pv1aCakVyg" target="_blank" style="text-decoration:none;display:block;"><div style="aspect-ratio:9/16;border:0.5px solid rgba(240,237,230,0.06);position:relative;overflow:hidden;"><img src="https://res.cloudinary.com/dlf3rffsh/image/upload/v1776550409/Money_Robots_and_a_Happy_4th_of_July_TV_Mini_Series_2025_ojcnhx.jpg" style="width:100%;height:100%;object-fit:cover;display:block;"><div style="position:absolute;bottom:10px;right:10px;width:20px;height:20px;border:0.5px solid rgba(240,237,230,0.3);display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.5);"><svg width="8" height="8" viewBox="0 0 8 8" fill="none"><path d="M1 7L7 1M7 1H2M7 1V6" stroke="#f0ede6" stroke-width="1"/></svg></div></div><div style="margin-top:10px;"><div style="font-size:10px;color:#444;letter-spacing:0.08em;margin-bottom:4px;">2025</div><div style="font-size:11px;font-weight:500;line-height:1.35;color:#ccc;">Money, Robots & Happy 4th of July</div></div></a></div>
+
+    <div><a href="https://www.reelshort.com/episodes/trailer-the-hidden-billionaire-in-first-class-689b432d58c2b18f9509250d-oltq2k170z" target="_blank" style="text-decoration:none;display:block;"><div style="aspect-ratio:9/16;border:0.5px solid rgba(240,237,230,0.06);position:relative;overflow:hidden;"><img src="https://res.cloudinary.com/dlf3rffsh/image/upload/v1776857096/The_Hidden_Billionaire_in_First_Class_TV_Mini_Series_2025_pd1rsz.jpg" style="width:100%;height:100%;object-fit:cover;display:block;"><div style="position:absolute;bottom:10px;right:10px;width:20px;height:20px;border:0.5px solid rgba(240,237,230,0.3);display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.5);"><svg width="8" height="8" viewBox="0 0 8 8" fill="none"><path d="M1 7L7 1M7 1H2M7 1V6" stroke="#f0ede6" stroke-width="1"/></svg></div></div><div style="margin-top:10px;"><div style="font-size:10px;color:#444;letter-spacing:0.08em;margin-bottom:4px;">2025</div><div style="font-size:11px;font-weight:500;line-height:1.35;color:#ccc;">The Hidden Billionaire in First Class</div></div></a></div>
+
+    <div><a href="https://www.reelshort.com/episodes/trailer-ceo-s-twins-want-mommy-back-6858fa90d5ac8f5f560d3c25-6qozlt7n9x" target="_blank" style="text-decoration:none;display:block;"><div style="aspect-ratio:9/16;border:0.5px solid rgba(240,237,230,0.06);position:relative;overflow:hidden;"><img src="https://lh3.googleusercontent.com/d/1htinkCnIKBJHOeG4Vy5q9DUlN3og8_aX" style="width:100%;height:100%;object-fit:cover;display:block;"><div style="position:absolute;bottom:10px;right:10px;width:20px;height:20px;border:0.5px solid rgba(240,237,230,0.3);display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.5);"><svg width="8" height="8" viewBox="0 0 8 8" fill="none"><path d="M1 7L7 1M7 1H2M7 1V6" stroke="#f0ede6" stroke-width="1"/></svg></div></div><div style="margin-top:10px;"><div style="font-size:10px;color:#444;letter-spacing:0.08em;margin-bottom:4px;">2025</div><div style="font-size:11px;font-weight:500;line-height:1.35;color:#ccc;">The CEO's Twins Want Mommy Back</div></div></a></div>
+
+    <div><div style="aspect-ratio:9/16;border:0.5px solid rgba(240,237,230,0.06);position:relative;overflow:hidden;"><img src="https://res.cloudinary.com/dlf3rffsh/image/upload/v1776857095/My_Vampire_System_2_TV_Mini_Series_2024_v1l3p0.jpg" style="width:100%;height:100%;object-fit:cover;display:block;"></div><div style="margin-top:10px;"><div style="font-size:10px;color:#444;margin-bottom:4px;">2024</div><div style="font-size:11px;font-weight:500;line-height:1.35;color:#ccc;">My Vampire System 2</div></div></div>
+
+    <div><div style="aspect-ratio:9/16;border:0.5px solid rgba(240,237,230,0.06);position:relative;overflow:hidden;"><img src="https://res.cloudinary.com/dlf3rffsh/image/upload/v1776857095/Chosen_by_Fate_Rejected_by_the_Alpha_TV_Mini_Series_2024_mjk9nm.jpg" style="width:100%;height:100%;object-fit:cover;display:block;"></div><div style="margin-top:10px;"><div style="font-size:10px;color:#444;margin-bottom:4px;">2024</div><div style="font-size:11px;font-weight:500;line-height:1.35;color:#ccc;">Chosen by Fate, Rejected by the Alpha</div></div></div>
+
+    <div><div style="aspect-ratio:9/16;border:0.5px solid rgba(240,237,230,0.06);position:relative;overflow:hidden;"><img src="https://res.cloudinary.com/dlf3rffsh/image/upload/v1776857094/Chosen_by_Fate_Rejected_by_the_Alpha_TV_Mini_Series_2024_Diversity_whjauq.jpg" style="width:100%;height:100%;object-fit:cover;display:block;"></div><div style="margin-top:10px;"><div style="font-size:10px;color:#444;margin-bottom:4px;">2024</div><div style="font-size:11px;font-weight:500;line-height:1.35;color:#ccc;">Chosen by Fate, Rejected by the Alpha — Diversity</div></div></div>
+
+    <div><div style="aspect-ratio:9/16;border:0.5px solid rgba(240,237,230,0.06);position:relative;overflow:hidden;"><img src="https://res.cloudinary.com/dlf3rffsh/image/upload/v1776857096/Rekindled_Heartache_TV_Mini_Series_2024_ch8o1a.jpg" style="width:100%;height:100%;object-fit:cover;display:block;"></div><div style="margin-top:10px;"><div style="font-size:10px;color:#444;margin-bottom:4px;">2024</div><div style="font-size:11px;font-weight:500;line-height:1.35;color:#ccc;">Rekindled Heartache</div></div></div>
+
+    <div><div style="aspect-ratio:9/16;background:#1f0808;border:0.5px solid rgba(240,237,230,0.06);display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#333;text-transform:uppercase;">Poster coming</span></div><div style="margin-top:10px;"><div style="font-size:10px;color:#444;margin-bottom:4px;">2024</div><div style="font-size:11px;font-weight:500;line-height:1.35;color:#ccc;">My Vampire System Omnibus</div></div></div>
+
+    <div><div style="aspect-ratio:9/16;background:#181808;border:0.5px solid rgba(240,237,230,0.06);display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#333;text-transform:uppercase;">Poster coming</span></div><div style="margin-top:10px;"><div style="font-size:10px;color:#444;margin-bottom:4px;">2024</div><div style="font-size:11px;font-weight:500;line-height:1.35;color:#ccc;">Supreme Magus</div></div></div>
+
+    <div><div style="aspect-ratio:9/16;background:#080818;border:0.5px solid rgba(240,237,230,0.06);display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#333;text-transform:uppercase;">Poster coming</span></div><div style="margin-top:10px;"><div style="font-size:10px;color:#444;margin-bottom:4px;">2024</div><div style="font-size:11px;font-weight:500;line-height:1.35;color:#ccc;">Super Gene</div></div></div>
+
+    <div><div style="aspect-ratio:9/16;background:#180818;border:0.5px solid rgba(240,237,230,0.06);display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#333;text-transform:uppercase;">Poster coming</span></div><div style="margin-top:10px;"><div style="font-size:10px;color:#444;margin-bottom:4px;">2024</div><div style="font-size:11px;font-weight:500;line-height:1.35;color:#ccc;">Chosen by Fate</div></div></div>
+
+    <div><div style="aspect-ratio:9/16;background:#140808;border:0.5px solid rgba(240,237,230,0.06);display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#333;text-transform:uppercase;">Poster coming</span></div><div style="margin-top:10px;"><div style="font-size:10px;color:#444;margin-bottom:4px;">2024</div><div style="font-size:11px;font-weight:500;line-height:1.35;color:#ccc;">My Vampire System</div></div></div>
+
+    <div><div style="aspect-ratio:9/16;background:#0a1018;border:0.5px solid rgba(240,237,230,0.06);display:flex;align-items:center;justify-content:center;"><span style="font-size:8px;color:#333;text-transform:uppercase;">Poster coming</span></div><div style="margin-top:10px;"><div style="font-size:10px;color:#444;margin-bottom:4px;">2024</div><div style="font-size:11px;font-weight:500;line-height:1.35;color:#ccc;">Mated to the Alpha</div></div></div>
+
+  </div>
+</div>
+
+<!-- DIRECTORS -->
+<div id="directors" style="padding:80px 40px;border-bottom:0.5px solid rgba(240,237,230,0.1);">
+  <div style="font-size:10px;letter-spacing:0.22em;color:#555;text-transform:uppercase;margin-bottom:64px;">Directors We Work With</div>
+
+<!-- ROW 1 -->
+<div style="display:grid;grid-template-columns:1fr 0.5px 1fr;margin-bottom:0;">
+
+  <div style="padding:48px 80px 48px 0;">
+    <div class="director-photo">
+      <img src="https://res.cloudinary.com/dlf3rffsh/image/upload/v1776788341/Mragendra_Singh_wj5tao.jpg">
+    </div>
+    <div class="director-role">Director / Creative Producer</div>
+    <div class="director-name">Mragendra Singh</div>
+    <div class="director-meta">From Bhopal, India. Specializing in vertical micro-drama, with over 100 million views across leading platforms including Dramabox, ReelShorts, and ShortMax. His work combines cinematic storytelling with a deep understanding of mobile-first audiences and fast-paced production.</div>
+  </div>
+
+  <div style="background:rgba(240,237,230,0.1);"></div>
+
+  <div style="padding:48px 0 48px 80px;">
+    <div class="director-photo top">
+      <img src="https://res.cloudinary.com/dlf3rffsh/image/upload/v1776788314/JP_San_Pedro_Director_daf9ws.jpg">
+    </div>
+    <div class="director-role">Writer / Director</div>
+    <div class="director-name">JP San Pedro</div>
+    <div class="director-meta">From Puerto Rico, is a director and filmmaker known for his performance-driven approach, shaped by over two decades as a working actor. His award-winning work spans film, web series, and commercial campaigns, combining strong visual style with authentic storytelling.</div>
+  </div>
+
+</div>
+
+<!-- DIVIDER -->
+<div style="height:0.5px;background:rgba(240,237,230,0.1);"></div>
+
+<!-- ROW 2 -->
+<div style="display:grid;grid-template-columns:1fr 0.5px 1fr;">
+
+  <div style="padding:48px 80px 0 0;">
+    <div class="director-photo">
+      <img src="https://res.cloudinary.com/dlf3rffsh/image/upload/v1776788292/Gerald_B_Fillmore_Director_mibc39.jpg">
+    </div>
+    <div class="director-role">Writer / Director / Actor</div>
+    <div class="director-name">Gerald B. Fillmore</div>
+    <div class="director-meta">Spanish-British-American filmmaker and performer whose work spans major platforms including Netflix, HBO Max, and Amazon. His films and shorts have earned over 100 international awards, with <em>Amor en toda la cara</em> receiving global festival recognition.</div>
+  </div>
+
+  <div style="background:rgba(240,237,230,0.1);"></div>
+
+  <div style="padding:48px 0 0 80px;">
+    <div style="width:140px;height:140px;border-radius:50%;overflow:hidden;margin-bottom:20px;">
+      <img src="https://res.cloudinary.com/dlf3rffsh/image/upload/v1776855368/Mario_Garza_Director_mo6lww.jpg" style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block;filter:grayscale(20%);">
+    </div>
+    <div class="director-role">Creative Director / Writer</div>
+    <div class="director-name">Mario Garza</div>
+    <div class="director-meta">From Toluca, Mexico, known for crafting emotionally driven, visually compelling stories across fast-paced production environments. With a strong focus on performance and pacing, he brings a cinematic approach.</div>
+  </div>
+
+</div>
+
+</div>
+
+<!-- OUR PROCESS -->
+<div id="process" style="padding:80px 40px;border-bottom:0.5px solid rgba(240,237,230,0.1);">
+  <div style="font-size:10px;letter-spacing:0.22em;color:#555;text-transform:uppercase;margin-bottom:48px;">Our Process</div>
+  <div style="display:grid;grid-template-columns:repeat(5,1fr);border-left:0.5px solid rgba(240,237,230,0.1);">
+    <div style="padding:0 28px;border-right:0.5px solid rgba(240,237,230,0.1);"><div style="font-size:11px;letter-spacing:0.16em;color:#444;text-transform:uppercase;margin-bottom:14px;">01</div><div style="font-size:17px;font-weight:400;margin-bottom:12px;">Concept & Script</div><div style="font-size:13px;color:#555;line-height:1.65;">Your idea or ours — 35 in-house screenwriters shape it into a platform-ready story.</div></div>
+    <div style="padding:0 28px;border-right:0.5px solid rgba(240,237,230,0.1);"><div style="font-size:11px;letter-spacing:0.16em;color:#444;text-transform:uppercase;margin-bottom:14px;">02</div><div style="font-size:17px;font-weight:400;margin-bottom:12px;">Pre-Production</div><div style="font-size:13px;color:#555;line-height:1.65;">Casting from 300+ in-house talents. Locations, crew, and full production planning.</div></div>
+    <div style="padding:0 28px;border-right:0.5px solid rgba(240,237,230,0.1);"><div style="font-size:11px;letter-spacing:0.16em;color:#444;text-transform:uppercase;margin-bottom:14px;">03</div><div style="font-size:17px;font-weight:400;margin-bottom:12px;">Production</div><div style="font-size:13px;color:#555;line-height:1.65;">15 film crews shooting vertical-format content built for Drama Box, ReelShort, My Drama and more.</div></div>
+    <div style="padding:0 28px;border-right:0.5px solid rgba(240,237,230,0.1);"><div style="font-size:11px;letter-spacing:0.16em;color:#444;text-transform:uppercase;margin-bottom:14px;">04</div><div style="font-size:17px;font-weight:400;margin-bottom:12px;">Post-Production</div><div style="font-size:13px;color:#555;line-height:1.65;">Editing, color grading, sound design, and VFX — optimized for vertical mobile viewing.</div></div>
+    <div style="padding:0 28px;"><div style="font-size:11px;letter-spacing:0.16em;color:#444;text-transform:uppercase;margin-bottom:14px;">05</div><div style="font-size:17px;font-weight:400;margin-bottom:12px;">Delivery</div><div style="font-size:13px;color:#555;line-height:1.65;">Final cut to platform in 3–4 months. Full distribution support across 7+ platforms worldwide.</div></div>
+  </div>
+</div>
+
+<!-- FOOTER CTA -->
+<div id="contact" style="padding:80px 40px;text-align:center;">
+  <div style="font-size:10px;letter-spacing:0.2em;color:#444;text-transform:uppercase;margin-bottom:16px;">Got an exciting idea?</div>
+  <div style="font-size:52px;font-weight:300;letter-spacing:-0.02em;margin-bottom:32px;">Let's do something<br>meaningful.</div>
+  <a href="mailto:mauricio@mamediaproductions.com" style="display:inline-block;border:0.5px solid rgba(240,237,230,0.4);padding:14px 40px;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:#f0ede6;text-decoration:none;">Offer a project →</a>
+  <div style="margin-top:52px;font-size:10px;letter-spacing:0.12em;color:#2a2a28;text-transform:uppercase;">MA Media Productions &nbsp;&nbsp;© 2025</div>
+</div>
+
+<script>
+(function(){
+  var sections = ['#about', '#portfolio', '#directors', '#process', '#contact'];
+  sections.forEach(function(sel){
+    var section = document.querySelector(sel);
+    if(!section) return;
+    Array.from(section.children).forEach(function(child){
+      child.classList.add('fade-up');
+    });
+  });
+  var observer = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.fade-up').forEach(function(el){
+    observer.observe(el);
+  });
+})();
+
+function openReel(){
+  var overlay = document.getElementById('reel-overlay');
+  var iframe = document.getElementById('reel-iframe');
+  iframe.src = 'https://player.vimeo.com/video/1070487830?autoplay=1&title=0&byline=0&portrait=0';
+  overlay.style.display = 'flex';
+  document.body.style.overflow = 'hidden';
+}
+
+function closeReel(){
+  var overlay = document.getElementById('reel-overlay');
+  var iframe = document.getElementById('reel-iframe');
+  iframe.src = '';
+  overlay.style.display = 'none';
+  document.body.style.overflow = '';
+}
+
+document.addEventListener('keydown', function(e){
+  if(e.key === 'Escape') closeReel();
+});
+
+document.getElementById('reel-overlay').addEventListener('click', function(e){
+  if(e.target === this) closeReel();
+});
+</script>
+</body>
+</html>
